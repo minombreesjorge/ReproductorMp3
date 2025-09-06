@@ -1,0 +1,8 @@
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\bin\Debug\ReproductorDeMp3.exe
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\bin\Debug\ReproductorDeMp3.pdb
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.csprojResolveAssemblyReference.cache
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.exe
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.pdb
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.MainForm.resources
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.Registrar.resources
+C:\Users\USUARIO\Documents\SharpDevelop Projects\ReproductorDeMp3\ReproductorDeMp3\obj\Debug\ReproductorDeMp3.csproj.GenerateResource.Cache
